@@ -204,7 +204,7 @@
     "tailwindcss-dotted-background": "^1.1.0",
     "ts-jest": "^29.4.0",
     "typescript": "^5.4.5",
-    "ua-parser-js": "^1.0.38",
+    "ua-parser-js": "^1.0.42",
     "vite": "^7.3.1",
     "vite-plugin-istanbul": "^8.0.0",
     "vite-plugin-svgr": "^4.5.0",
